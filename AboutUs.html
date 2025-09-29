@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - SafeByte</title>
+    <link rel="icon" href="https://th.bing.com/th/id/OIP.3AA4Xw8xlfAufxI_D_YpGwHaHZ?rs=1&pid=ImgDetMain" type="image/x-icon" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Global Styles */
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            color: white;
+            height: 100%; /* Ensures full height for the background */
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: rgba(31, 31, 31, 0.9); /* Slight transparency for better readability */
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 4px solid #38b5b5;
+        }
+
+        header h1 {
+            margin: 0;
+            padding: 0px;
+            border: 0px solid #38b5b5;
+            border-radius: 5px;
+            font-size: 2rem;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            font-weight: bold;
+            padding: 10px 15px;
+            border-radius: 5px;
+            transition: background-color 0.3s, color 0.3s, border 0.3s;
+            border: 2px solid transparent;
+        }
+
+        nav ul li a:hover {
+            background-color: #38b5b5;
+            color: #121212;
+            border: 2px solid #38b5b5;
+        }
+
+        /* About Us Section */
+        .about-section {
+            padding: 40px 20px;
+            background-image: url('https://cdn.pixabay.com/photo/2018/05/04/15/49/cyber-security-3374252_1280.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh; /* Full viewport height */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            color: white;
+            text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.8);
+        }
+
+        .about-section h2 {
+            color: #38b5b5;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .about-card {
+            background-color: rgba(44, 62, 80, 0.8); /* Semi-transparent for better readability */
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        .about-card:hover {
+            transform: translateY(-10px);
+            background-color: rgba(52, 152, 219, 0.9);
+        }
+
+        .about-card h3 {
+            color: #38b5b5;
+        }
+
+        .about-card p {
+            line-height: 1.6;
+        }
+ /* Fixed Social Media Icons */
+ .social-icons {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        .social-icons a {
+            color: white;
+            margin: 10px 0;
+            font-size: 24px;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            color: #38b5b5;
+        }
+        /* Footer */
+        footer {
+            background-color: rgba(31, 31, 31, 0.9); /* Match header transparency */
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            border-top: 4px solid #38b5b5;
+
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" style="text-decoration: none; color: inherit;">
+            <h1>SafeByte</h1>
+          </a>
+        <nav>
+            <ul>
+                <li><a href="Solutions.html">Solutions</a></li>
+                <li><a href="Service.html">Services</a></li>
+                <li><a href="help.html">Help</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <div class="about-section">
+        <h2>About Us</h2>
+        <div class="about-content">
+            <div class="about-card">
+                <h3>Our Mission</h3>
+                <p>At SafeByte, we are dedicated to fortifying digital infrastructures and safeguarding sensitive data. Our mission is to empower businesses with cutting-edge cybersecurity solutions that combat the ever-evolving threats in today's digital landscape.</p>
+            </div>
+            <div class="about-card">
+                <h3>What We Do</h3>
+                <p>We specialize in industrial cybersecurity, protecting operational technology (OT) environments through robust access controls, secure engineering practices, and continuous monitoring. Our solutions address vulnerabilities before they become threats.</p>
+            </div>
+            <div class="about-card">
+                <h3>Our Expertise</h3>
+                <p>With a team of highly skilled professionals and state-of-the-art tools, Byte-Safe delivers comprehensive services, including threat detection, incident response planning, and advanced network security practices tailored to your needs.</p>
+            </div>
+            <div class="about-card">
+                <h3>Customer-Centric Approach</h3>
+                <p>Our customers are at the heart of everything we do. We provide tailored cybersecurity solutions that align with your unique business goals, ensuring maximum protection and value.</p>
+            </div>
+            <div class="about-card">
+                <h3>Innovation and Research</h3>
+                <p>We stay ahead of the curve through constant innovation and research, developing tools and techniques to counteract emerging threats in the cybersecurity landscape.</p>
+            </div>
+            
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Byte-Safe. All rights reserved.</p>
+    </footer>
+    <!-- Fixed Social Media Icons -->
+    <div class="social-icons">
+        <a href="https://www.instagram.com/safebyte_team?igsh=b29sYTVndnJqenRw" target="_blank"><i class="fab fa-instagram"></i></a>
+    <a href="https://youtube.com/@safebyte-f2i?si=wbUUclJg4KsdzGie" target="_blank"><i class="fab fa-youtube"></i></a>
+    <a href="https://www.linkedin.com/in/safe-byte-a43a90361?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"><i class="fab fa-linkedin"></i></a>
+    <a href="https://github.com/aayush-ethclhkr" target="_blank"><i class="fab fa-github"></i></a>
+    
+    </div>
+</body>
+</html>
+

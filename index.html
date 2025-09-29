@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeByte</title>
+   <!-- Favicon -->
+   <link rel="icon" href="https://th.bing.com/th/id/OIP.3AA4Xw8xlfAufxI_D_YpGwHaHZ?rs=1&pid=ImgDetMain" type="image/x-icon" />
+   <!-- Font Awesome CDN for Social Media Icons -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #121212; /* Dark background color */
+            color: white;/* White text for contrast */
+            padding-bottom: 70px; /* Space for social media icons at the bottom */
+        }
+
+        header {
+            background-color: #1f1f1f; /* Darker header */
+            color: white;
+            padding: 20px 20px; /* Increased padding for a taller header */
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 4px solid #38b5b5; /* Added border under the header */
+        }
+
+        header h1 {
+            margin: 0;
+            padding: 0px;
+            border: 0px solid #38b5b5; /* Orange border around Byte-Safe */
+            border-radius: 5px;
+            font-size: 2rem; /* Larger font size for the logo */
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px 15px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease, color 0.3s ease, border 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        nav ul li a:hover {
+            background-color: #38b5b5;
+            color: #121212;
+            border: 2px solid #38b5b5;
+        }
+
+        .signup-button-header a {
+            
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background-color 0.3s ease, border 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .signup-button-header a:hover {
+            background-color: #38b5b5;
+            border: 2px solid #38b5b5;
+        }
+
+        .hero {
+            background-image: url('https://cdn.pixabay.com/photo/2020/04/25/12/14/circle-5090539_1280.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 500px;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(-20px);
+            transition: opacity 1s ease, transform 1s ease;
+        }
+
+        .hero.loaded {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin: 10px 0;
+        }
+        /* Background video */
+        .bg-video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+            z-index: -1;
+            filter: brightness(0.5);
+        }
+
+        .content {
+            padding: 20px;
+            background-color: #181818; /* Darker content background */
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h3 {
+            color: #ffa500;
+            margin-bottom: 10px;
+        }
+
+        .section p {
+            line-height: 1.6;
+        }
+
+        .blog-cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .blog-card {
+            background-color: #2c3e50; /* Dark blue with a hint of green for a techy look */
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-10px);
+            background-color: #38b5b5; /* Light green on hover to signify active/secure */
+        }
+
+        .blog-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .blog-card h4 {
+            color: #ffffff;
+            margin-top: 15px;
+            font-size: 1.2rem; /* Increased font size for better readability */
+        }
+
+        .blog-card p {
+            font-size: 0.9rem;
+            margin-top: 10px;
+            color: #ecf0f1; /* Light gray text for better contrast */
+        }
+
+        footer {
+            background-color: #1f1f1f;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            padding: 5px 10px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        footer a:hover {
+            background-color: #38b5b5;
+            color: #121212;
+        }
+
+        .login-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f4f4f4;
+        }
+
+        .login-container form {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            width: 300px;
+        }
+
+        .login-container h2 {
+            text-align: center;
+            color: #004b87;
+        }
+
+        .login-container label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .login-container input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .login-container button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 20px;
+            background-color: #004b87;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .login-container button:hover {
+            background-color: #38b5b5;
+        }
+
+        .back-link {
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .back-link a {
+            color: #004b87;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        .back-link a:hover {
+            color: #38b5b5;
+        }
+          /* Fixed Social Media Icons */
+        .social-icons {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            z-index: 1000; /* Ensures icons stay on top */
+        }
+
+        .social-icons a {
+            color: white;
+            margin: 10px 0;
+            font-size: 24px;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            color: #38b5b5;
+        }
+    </style>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            document.querySelector(".hero").classList.add("loaded");
+        });
+    </script>
+</head>
+<body>
+    <header>
+        <h1><a href="index.html" style="color: white; text-decoration: none;">SafeByte</a></h1>
+        <nav>
+            <ul>
+                <li><a href="Solutions.html">Solution</a></li>
+                <li><a href="Service.html">Services</a></li>
+                <li><a href="help.html">Help</a></li>
+                <li><a href="AboutUs.html">AboutUs</a></li>
+                
+                <li class="signup-button-header"><a href="Signup .html">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <!-- Video background section -->
+        <video autoplay muted loop playsinline class="bg-video">
+            <source src="https://videos.pexels.com/video-files/3141210/3141210-uhd_2560_1440_25fps.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <h2 style="color: #38b5b5;">Empowering Secure Technology</h2>
+        <p>SafeByte drives digital innovation through advanced cybersecurity solutions</p>
+        
+    </div>
+
+    <div class="content">
+        <div class="blog-cards">
+            <div class="blog-card">
+                <img src="https://i.dailymail.co.uk/1s/2025/04/21/14/97514859-0-image-a-2_1745241336234.jpg" alt="Cybersecurity Blog Image 1">
+                <h4>Marks and Spencer says 'cyber incident' has hit stores after admitting major services were still down
+                </h4>
+                <p>Marks & Spencer has warned a 'cyber incident' hit its stores nationwide which caused widespread mayhem and disruption for shoppers. 
+                    Customers faced pandemonium yesterday as they were turned away from tills after contactless payments and click-and-collect orders were rocked by the glitch. 
+                    The retail giant said the contactless payment issue has since been fixed but admitted it was still struggling with woes blighting its click-and-collect service. 
+                    </p>
+            </div>
+            <div class="blog-card">
+                <img src="https://image-optimizer.cyberriskalliance.com/unsafe/1920x0/https://files.cyberriskalliance.com/wp-content/uploads/2024/12/2025-Year-Cybersecurity.jpg" alt="Cybersecurity Blog Image 2">
+                <h4>Rise of AI “Employees” Raises Global Cybersecurity Concerns  </h4>
+                <p>Anthropic expects AI-powered virtual employees to begin roaming corporate networks in the next year, the company's top security leader told Axios in an interview this week.
+
+                    Why it matters: Managing those AI identities will require companies to reassess their cybersecurity strategies or risk exposing their networks to major security breaches.
+                    
+                    </p>
+            </div>
+            <div class="blog-card">
+                <img src="https://morningstar-morningstar-prod.web.arc-cdn.net/resizer/3Fl9dBMSQA9JqP2xKcL5Mkz7KMo=/2400x2400/cloudfront-us-east-1.images.arcpublishing.com/morningstar/5V5V2ZHYHNFAPPRQFAP4ARGKLQ.png" alt="Cybersecurity Blog Image 3">
+                <h4>Reco Raises $25M to Protect SaaS Apps Using AI Agents</h4>
+                <p>AI startup Reco just raised a $25 million extension round from Insight Partners and other investors.
+                    The startup provides a SaaS security platform that uses AI agents to secure companies' software.
+                    As companies embrace AI tools, startups are creating security software to keep their platforms safe.</p>
+            </div>
+            <div class="blog-card">
+                <img src="https://assets.weforum.org/article/image/responsive_large_2GOu_-xGKxynW6Su2NwGaMx2uzVMKW918m53WkgmHOY.jpg" alt="Cybersecurity Blog Image 4">
+                <h4>Global Cyberattacks Surge by 44% in 2025   </h4>
+                <p>The State of Global Cyber Security 2025. With an alarming 44% increase in global cyber-attacks year-over-year, the report unveils new cyber trends, emerging threat actor tactics, and actionable CISO guidance for navigating this changing landscape unscathed.
+
+                    “Cyber security in 2025 is not only about protecting networks; it’s about safeguarding trust in our systems and institutions. The State of Global Cyber Security 2025 highlights the rapid evolution of threats and reinforces the need for resilience in the face of persistent and complex adversaries,” said Maya Horowitz, VP of Research at Check Point Software</p>
+            </div>
+        </div>
+
+        
+    </div>
+ <!-- Fixed Social Media Icons -->
+ <div class="social-icons">
+    <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+    <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+    <a href="https://www.linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+    <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+    <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+</div>
+    <footer>
+        <p>&copy; 2025 Byte-Safe. All rights reserved.</p>
+    </footer>
+</body>
+</html>

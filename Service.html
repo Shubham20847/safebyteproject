@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - SafeByte</title>
+    <style>
+        /* Global Styles */
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            color: white;
+            background-image: url('https://static.vecteezy.com/system/resources/previews/001/330/277/non_2x/cyber-technology-security-network-protection-design-free-vector.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            position: relative;
+        }
+
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: -1;
+        }
+
+        header {
+            background-color: rgba(31, 31, 31, 0.9);
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 0px solid #2a2c2c;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            color: #f4f7f8;
+            margin: 0;
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: 50px;
+        }
+
+        .nav-buttons a {
+            text-decoration: none;
+            padding: 10px 15px;
+            color: white;
+            background-color: #1c1d1d;
+            border-radius: 3px;
+            font-size: 1rem;
+            font-weight: bold;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+
+        .nav-buttons a:hover {
+            transform: scale(1.1);
+            background-color: #38b5b5;
+        }
+
+        .services-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .service-card {
+            background-color: rgba(31, 31, 31, 0.7); /* Transparent theme */
+            border: 1px solid #38b5b5;
+            border-radius: 15px;
+            padding: 30px 20px;
+            text-align: center;
+            transition: transform 0.4s ease, box-shadow 0.4s ease, background-color 0.4s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.8);
+            background-color: rgba(255, 165, 0, 0.1);
+        }
+
+        .service-card i {
+            font-size: 3rem;
+            color: #38b5b5;
+            margin-bottom: 15px;
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover i {
+            transform: scale(1.2);
+        }
+
+        .service-card h3 {
+            color: #38b5b5;
+            font-size: 1.7rem;
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #f4f7f8;
+        }
+        /* Fixed Social Media Icons */
+        .social-icons {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        .social-icons a {
+            color: white;
+            margin: 10px 0;
+            font-size: 24px;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            color: #38b5b5;
+        }
+
+        footer {
+            background-color: rgba(31, 31, 31, 0.9);
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+            border-top: 3px solid #38b5b5;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+       
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+            .service-card i {
+                font-size: 2.5rem;
+            }
+
+            .service-card h3 {
+                font-size: 1.3rem;
+            }
+
+            .nav-buttons a {
+                font-size: 0.9rem;
+                padding: 8px 15px;  
+            }
+        }
+    </style>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="overlay"></div>
+    <header>
+        <a href="index.html" style="text-decoration: none; color: inherit;">
+            <h1>SafeByte</h1>
+          </a>
+        <div class="nav-buttons">
+            <a href="Solutions.html">Solutions</a>
+            <a href="AboutUs.html">About Us</a>
+            <a href="Signup .html">Signup</a>
+        </div>
+    </header>
+
+    <section class="services-container">
+        <div class="service-card">
+
+            <a href="passwordmanager.html" style="text-decoration: none; color: inherit;">
+                <h3>Smart Password Manager</h3>
+            <p>A secure Python-based password manager that stores and retrieves passwords safely.
+                Includes OTP-based email verification for secure recovery..</p>
+            </a>
+        </div>
+        <div class="service-card">
+
+            <a href="https://www.youtube.com" style="text-decoration: none; color: inherit;">
+                <h3>Malware Detector Tool</h3>
+             
+            <p>A compact Python-based tool designed to help small businesses, IT admins, and cybersecurity learners to quickly analyze suspicious files and detect potential malware using static analysis techniques — without sending files to third-party servers.
+
+            </p>
+            </a>
+        </div>
+        
+        
+        
+        <div class="service-card">
+            <a href="Solutions.html" style="text-decoration: none; color: inherit;">
+                <h3>Cybersecurity Related Blogs</h3>
+              
+           
+            <p>Stay ahead of the hackers with insights from the cyber frontline,
+                Explore tips, tools, and tales from the dark corners of the digital world.</p></a>
+
+        </div>
+        <div class="service-card">
+
+        <nav>
+            <a href="vulnerability.html" style="text-decoration: none; color: inherit;">
+                <h3>  Vulnerability Assessment Tool</h3>
+             
+            <p>Scans systems deep to find every crack and flaw,So you can patch the holes before attackers even draw.</p>
+        </a>
+        </div>
+        <div class="service-card">
+            <a href="index.html" style="text-decoration: none; color: inherit;">
+                <a href="https://www.youtube.com/watch?v=hmjlQ4vPt4c" style="text-decoration: none; color: inherit;">
+                <h1 style="color: #38b5b5;">Video Tutorials</h1>
+                <p>Expertise video lectures on security improvement of your business.</p>
+            </a>
+        </div>
+        
+        <div class="service-card">
+            <a href="index.html" style="text-decoration: none; color: inherit;">
+                <a href="https://www.youtube.com/watch?v=hmjlQ4vPt4c" style="text-decoration: none; color: inherit;">
+                <h1 style="color: #38b5b5;">Book Your 1:1 Call</h1>
+                <p>Get Personalized Guidance: Tere specific doubts aur challenges ke liye tailor-made solutions milenge — no generic advice.</p>
+            </a>
+        </div>
+
+
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Byte-Safe. All rights reserved.</p>
+        <div class="social-icons">
+            <a href="https://www.instagram.com/safebyte_team?igsh=b29sYTVndnJqenRw" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://youtube.com/@safebyte-f2i?si=wbUUclJg4KsdzGie" target="_blank"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.linkedin.com/in/safe-byte-a43a90361?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/aayush-ethclhkr" target="_blank"><i class="fab fa-github"></i></a>
+        
+        </div>
+    </footer>
+</body>
+</html>
+
+
